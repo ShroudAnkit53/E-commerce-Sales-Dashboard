@@ -6,6 +6,10 @@ An interactive **Power BI dashboard** for exploring e-commerce sales performance
 
 The dashboard is built around an e-commerce dataset covering **1 January 2018 to 31 December 2018**. It combines order information with transaction details to support analysis across sales, profit, product categories, payment methods, customers, and geographic locations.
 
+
+https://github.com/user-attachments/assets/722340f7-916c-4a82-a535-314bbd50c964
+
+
 ## Files Included
 
 | File | Description |
